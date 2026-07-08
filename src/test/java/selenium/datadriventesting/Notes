@@ -1,0 +1,10 @@
+Hierarchy of Excel file:
+    Excel File -> Workbook -> Sheets -> Rows -> Cells
+
+XSSFWorkbook -> used to deal with Workbook
+XSSFSheet -> used to deal with Sheet
+XSSFRow -> used to deal with Row
+XSSFCell -> used to deal with Cell
+
+FileInputStream -> used for reading a file
+FileOutputStream -> used for writing in a file

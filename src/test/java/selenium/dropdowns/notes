@@ -1,0 +1,4 @@
+Select class has 3 methods:
+    1. selectByVisibleText();
+    2. selectByValue();
+    3. selectByIndex();
