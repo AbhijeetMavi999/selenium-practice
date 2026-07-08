@@ -25,7 +25,6 @@ public class ScrollingToPageDemo {
 //        js.executeScript("window.scrollBy(0, document.body.scrollHeight)");
 
 //        Thread.sleep(3000);
-
         // Scroll to start of the page
 //        js.executeScript("window.scrollBy(0, -document.body.scrollHeight)");
     }
