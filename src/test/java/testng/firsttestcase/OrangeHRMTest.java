@@ -1,4 +1,4 @@
-package testng;
+package testng.firsttestcase;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;

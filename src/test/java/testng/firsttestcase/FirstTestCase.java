@@ -1,4 +1,4 @@
-package testng;
+package testng.firsttestcase;
 
 /*
 * Open App -> Login -> Logout
