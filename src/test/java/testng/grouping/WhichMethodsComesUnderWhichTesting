@@ -1,0 +1,10 @@
+loginByEmail    ->  Sanity
+loginByFacebook ->  Sanity
+loginByTwitter  ->  Sanity
+
+signupByEmail   ->  Regression
+signupByFacebook->  Regression
+signupByTwitter ->  Regression
+
+paymentInRupees ->  Sanity, Regression (Functional)
+paymentInDollars->  Sanity, Regression (Functional)

@@ -12,6 +12,6 @@ public class C2 {
 
     @AfterTest
     void at() {
-        System.out.println("Before Test");
+        System.out.println("After Test");
     }
 }
