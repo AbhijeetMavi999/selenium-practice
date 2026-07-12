@@ -5,7 +5,9 @@
     <test name="groupingTests">
         <groups>
             <run>
-                <include name="sanity"/>
+<!--                <include name="regression"/>-->
+<!--                <exclude name="sanity"/>-->
+                <include name="functional"/>
             </run>
         </groups>
         <classes>
